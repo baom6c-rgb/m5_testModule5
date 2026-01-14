@@ -1,0 +1,53 @@
+{
+  "categories": [
+    {
+      "id": "C01",
+      "name": "Áo"
+    },
+    {
+      "id": "C02",
+      "name": "Quần"
+    },
+    {
+      "id": "C03",
+      "name": "Phụ kiện"
+    }
+  ],
+  "products": [
+    {
+      "id": "P001",
+      "name": "Áo thun nam cổ tròn",
+      "importDate": "2024-10-01",
+      "quantity": 50,
+      "categoryId": "C01"
+    },
+    {
+      "id": "P002",
+      "name": "Quần jean nữ ống rộng",
+      "importDate": "2024-09-15",
+      "quantity": 30,
+      "categoryId": "C02"
+    },
+    {
+      "id": "P003",
+      "name": "Áo sơ mi nam tay dài",
+      "importDate": "2024-08-20",
+      "quantity": 80,
+      "categoryId": "C01"
+    },
+    {
+      "id": "P004",
+      "name": "thắt lưng da",
+      "importDate": "2026-01-14",
+      "quantity": 2,
+      "categoryId": "C03"
+    },
+    {
+      "id": "P005",
+      "name": "Quần short thể thao",
+      "importDate": "2024-10-05",
+      "quantity": 60,
+      "categoryId": "C02"
+    }
+  ]
+}

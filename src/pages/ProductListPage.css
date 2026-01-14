@@ -1,0 +1,24 @@
+.list-page {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.list-title {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.list-search {
+  margin-bottom: 20px;
+}
+
+.list-empty {
+  margin-top: 20px;
+  font-weight: bold;
+  color: #d32f2f;
+}
